@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Scratch/temp files
+scratch/
+
+# Chrome extension packaging
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
